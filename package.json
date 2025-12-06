@@ -1,0 +1,28 @@
+{
+  "name": "powerkids-chatbot-rewrite",
+  "version": "2.0.0",
+  "description": "Power Kids Gym WhatsApp Chatbot - Complete Rewrite with Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dashboard": "node dashboard/server.js",
+    "setup-rag": "node setup-rag.js",
+    "test": "node index.js"
+  },
+  "keywords": ["whatsapp", "chatbot", "power-kids-gym"],
+  "author": "BCG RISE 2.0",
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "sql.js": "^1.8.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "@langchain/openai": "^0.0.19",
+    "@langchain/community": "^0.0.29",
+    "@langchain/core": "^0.1.30",
+    "langchain": "^0.1.20",
+    "hnswlib-node": "^3.0.0"
+  }
+}
